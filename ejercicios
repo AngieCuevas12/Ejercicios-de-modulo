@@ -1,0 +1,149 @@
+//ejercicio 1
+using System;
+namespace HelloWorld
+{
+  class Program
+  {
+    static void Main(string[] args)
+    {
+      Console.WriteLine("Hello World!");    
+    }
+  }
+}
+//ejercicio 2
+Console.WriteLine("Digite su nombre: ");
+    string nombre = Console.ReadLine();
+    while (string.IsNullOrWhiteSpace(nombre))
+    {
+        Console.WriteLine("El nombre no puede estar vacio. Intente nuevamente");
+        nombre = Console.ReadLine();
+    }
+    
+    Console.WriteLine("Digite su edad: ");
+    string edadTexto = Console.ReadLine();
+    int edad;
+    while (!int.TryParse(edadTexto, out edad))
+    {
+        Console.WriteLine("La edad debe ser un numero. Intente nuevamente");
+        edadTexto = Console.ReadLine();
+    }
+    
+    Console.WriteLine("Digite su direccion: ");
+    string direccion = Console.ReadLine();
+    while (string.IsNullOrWhiteSpace(direccion))
+    {
+        Console.WriteLine("La dirección no puede estar vacia. Intente nuevamente ");
+        direccion = Console.ReadLine();
+    }
+    
+    Console.WriteLine("Digite su gmail: ");
+    string gmail = Console.ReadLine();
+    while (string.IsNullOrWhiteSpace(gmail))
+    {
+        Console.WriteLine(" El gmail no puede estar vacio. Intente nuevamente");
+        gmail = Console.ReadLine();
+    }
+    
+    Console.WriteLine("Datos:");
+    Console.WriteLine("Nombre: " + nombre);
+    Console.WriteLine("Edad: " + edad);
+    Console.WriteLine("Direccion: " + direccion);
+    Console.WriteLine("Gmail: " + gmail);
+    
+    int num1 = (2 + 4);
+    double num2 = num1 * num1;
+    
+    int num3 = (4 * 8);
+    double num4 = num3 * num3 * num3;
+    
+    double divi = num2 / num4;
+    
+    Console.WriteLine("numero 1 " + num2);
+    Console.WriteLine("numero 2 " + num3);
+    
+    Console.WriteLine("Respuesta: " + divi);
+    
+    double max = Math.Max(5, 10);
+    double min = Math.Min(5, 10);
+    Console.WriteLine(max);
+    Console.WriteLine(min);
+    
+        double raiz = Math.Sqrt(64);
+        Console.WriteLine(raiz);
+    
+        double abs = Math.Abs(-4.5);
+        Console.WriteLine(abs);
+    
+        double redondeo = Math.Round(0.0010986328125);
+        Console.WriteLine(redondeo);
+    
+        Console.WriteLine("Longitud de direccion: " + direccion.Length);
+    
+        Console.WriteLine("Nombre: " + nombre.ToUpper());
+        Console.WriteLine("gmail: " + gmail.ToLower());
+//ejercicio 3
+    int myNum = 15;
+    myNum = 20; 
+    Console.WriteLine(myNum);
+//ejercicio 4
+    const int myNum = 15;
+    myNum = 20; 
+// ejercicio 5
+    string name = "maria";
+    Console.WriteLine("Hello " + name);
+//ejercicio 6
+    int x = 5;
+    int y = 6;
+    Console.WriteLine(x + y);
+//ejercicio 7
+    Console.WriteLine("Dijite el numero 1: ");
+    double num1 = Double.Parse(Console.ReadLine());
+
+    Console.WriteLine("Dijite el numero 2: ");
+    double num2 = Double.Parse(Console.ReadLine());
+    
+    Console.WriteLine("Dijite el numero 3: ");
+    double num3 = Double.Parse(Console.ReadLine());
+    
+    Console.WriteLine("Dijite el numero 4: ");
+    double num4 = Double.Parse(Console.ReadLine());
+    
+    double suma = num1 + num2 + num3 + num4;
+    double resta = num1 - num2 -num3 - num4;
+    double multi = num1 * num2 *num3 * num4;
+    double divi = num1 / num2;
+    
+    Console.WriteLine($"Suma: {num1} + {num2} + {num3} + {num4} = " + suma);
+    Console.WriteLine($"Resta:  {num1} - {num2} - {num3} - {num4} ="+ resta);
+    Console.WriteLine($"Multiplicacion: {num1} * {num2} * {num3} * {num4} =" + multi);
+    Console.WriteLine($"Division: {num1} / {num2} =" + divi);
+//ejercicio 8
+    int myNum = 100000;
+    Console.WriteLine(myNum);
+//ejercicio 9
+    double myNum = 19.99D;
+    Console.WriteLine(myNum);
+//ejercicio 10
+    int myInt = 9;
+    double myDouble = myInt;       
+    Console.WriteLine(myInt);     
+    Console.WriteLine(myDouble);
+//ejercicio 11
+    double myDouble = 3.65;
+    int myInt = (int) myDouble;    
+    Console.WriteLine(myDouble);   
+    Console.WriteLine(myInt);
+//ejercicio 12
+    int myInt = 12;
+    double myDouble = 3.24;
+    bool myBool = true;
+
+    Console.WriteLine(Convert.ToString(myInt));    
+    Console.WriteLine(Convert.ToDouble(myInt));    
+    Console.WriteLine(Convert.ToInt32(myDouble));  
+    Console.WriteLine(Convert.ToString(myBool));
+//ejercicio 13
+  
+    
+
+  

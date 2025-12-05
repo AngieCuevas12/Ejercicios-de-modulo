@@ -143,6 +143,75 @@ Console.WriteLine("Digite su nombre: ");
     Console.WriteLine(Convert.ToInt32(myDouble));  
     Console.WriteLine(Convert.ToString(myBool));
 //ejercicio 13
+    Console.WriteLine("Enter your age:");
+    int age = Convert.ToInt32(Console.ReadLine());
+    Console.WriteLine("Your age is: " + age);
+//ejercicio 14
+    Console.WriteLine("digite el numero que desee: ");
+    int num = int.Parse(Console.ReadLine());
+    switch (num)
+    {
+        case 1:
+            Console.WriteLine("Monday");
+            break;
+        case 2:
+            Console.WriteLine("Tuesday");
+            break;
+        case 3:
+            Console.WriteLine("wednesday");
+            break;
+        case 4:
+            Console.WriteLine("thursday");
+            break;
+        case 5:
+            Console.WriteLine("Friday");
+            break;
+        case 6:
+            Console.WriteLine("Saturday");
+            break;
+        case 7:
+            Console.WriteLine("Sunday");
+            break;
+//ejercicio 15
+    class Car
+  {
+    private string model = "Mustang";
+    static void Main(string[] args)
+    {
+      Car myObj = new Car();
+      Console.WriteLine(myObj.model);
+    }
+  } 
+//ejercicio 16
+   class Program
+  {
+    static void Main(string[] args)
+    {
+      Person myObj = new Person();
+      myObj.Name = "Liam";
+      Console.WriteLine(myObj.Name);
+    }
+  }
+//ejercicio 17
+  Ciudadano c = new Ciudadano("1073232883");
+  Console.WriteLine("el dni es: " + c.DNI);
+//ejercicio 18
+  int day = 7; 
+        switch (day)
+        {
+            case 6:
+            Console.WriteLine("today is Saturday. ");
+            break;
+            case 7:
+            Console.WriteLine("today is Saturday. ");
+            break;
+            default:
+            Console.WriteLine("Looking forward to the weekend.");
+            break;
+        }
+    }
+}
+otro ejercicio
   
     
 
